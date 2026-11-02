@@ -23,6 +23,11 @@ For projects with MIT license:
 
 You can use the `reuse` tool to add copyright and license headers to all source files.
 
+Examples of adding headers to `python` files:
+```bash
+docker run --rm --volume $(pwd):/data fsfe/reuse annotate --copyright-prefix string --copyright "Cisco Systems, Inc. and its affiliates" -l "Apache-2.0" --skip-existing **/*.py 
+```
+
 Examples of adding headers to `go` files:
 ```bash
 docker run --rm --volume $(pwd):/data fsfe/reuse annotate --copyright-prefix string --copyright "Cisco Systems, Inc. and its affiliates" -l "Apache-2.0" --skip-existing **/*.go 
