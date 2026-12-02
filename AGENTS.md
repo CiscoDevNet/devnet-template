@@ -2,9 +2,8 @@
 
 > Edit the following template to provide users with a better experience when working with coding agents (VS Code, GitHub Copilot, Cursor, Codex, Gemini CLI, etc.).
 
-Provide the agent with information on which documentation and/or OpenAPI spec document to use.  
-For example, you can paste a direct link to the latest OpenAPI spec. 
-Direct link for Cisco Secure Access Authorization API:
+Point the agent to the documentation or OpenAPI spec to use, ideally a direct link to the latest spec. Add the `llms.txt` link of the documentation too, so the agent can find the related Markdown files itself. See [Give your agent the documentation](../overview/intro.md). Here is the main llms.txt [https://developer.cisco.com/llms.txt](https://developer.cisco.com/llms.txt), it contains links to llms.txt related to the products and solutions like this one https://developer.cisco.com/docs/modeling-labs/2-11/llms.txt. From this file, the Agent can have access to related markdown files or complete documentation
+Example of Direct link for Cisco Secure Access Authorization API:
 https://pubhub.devnetcloud.com/media/cloud-security-apis-in-eft/docs/secure-access/reference/auth/cisco_secure_access_token_authorization_api_2_0_0.yaml 
 
 Add information about the MCP servers needed for the project.
